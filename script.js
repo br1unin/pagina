@@ -71,21 +71,26 @@ function initNavigation() {
     const { navLinks } = DOMCache;
     
     navLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
-            e.preventDefault();
-            
-            // Optimización: usar classList con spread
-            [...navLinks].forEach(l => l.classList.remove('active'));
-            this.classList.add('active');
-            
-            const targetId = this.getAttribute('href').substring(1);
-            scrollToSection(targetId);
-        });
+        const href = link.getAttribute('href') || '';
+
+        // SOLO interceptar links que apuntan a una sección (#...)
+        if (href.startsWith('#')) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                [...navLinks].forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+                
+                const targetId = href.substring(1);
+                scrollToSection(targetId);
+            });
+        }
+        // Si NO empieza con # (por ej. sobre-nosotros.html), dejamos que el navegador abra la página normal
     });
     
-    // Debounce scroll para mejor performance
     window.addEventListener('scroll', debounce(updateActiveNavLink, 10));
 }
+
 
 // Configurar botones optimizados
 function initButtons() {
@@ -488,4 +493,8 @@ function subscribeNewsletterWhatsApp(email) {
     const message = `¡Hola! Quiero suscribirme al newsletter con el email: ${email}`;
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
+}
+function toggleNav() {
+    const navLinks = document.querySelector('.nav-links');
+    navLinks.classList.toggle('open');
 }

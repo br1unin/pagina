@@ -4,28 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Revolución Box</title>
+    <link rel="icon" href="icons/icono.png" type="image/png">
+    <link rel="apple-touch-icon" href="icons/icono.png">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-gray-100">
     <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">
-                    <img src="icons/icono.png" alt="Revolución Box" class="logo-img" loading="lazy">
-                    <span class="logo-text">Revolución Box</span>
-                </div>
-                
-                <div class="nav-links">
-                    <a href="#inicio" class="nav-link active">Inicio</a>
-                    <a href="#servicios" class="nav-link">Servicios</a>
-                    <a href="#precios" class="nav-link">Precios</a>
-                    <a href="#contacto" class="nav-link">Contacto</a>
-                </div>
+ <nav class="navbar">
+    <div class="container">
+        <div class="nav-content">
+            <div class="logo">
+                <img src="icons/icono.png" alt="Revolución Box" class="logo-img" loading="lazy">
+                <span class="logo-text">Revolución Box</span>
             </div>
+            
+            <!-- Botón hamburguesa (MÓVIL) -->
+            <button class="nav-toggle" aria-label="Abrir menú" onclick="toggleNav()">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Links de navegación -->
+            <div class="nav-links">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#precios" class="nav-link">Precios</a>
+                <a href="sobre-nosotros.html" class="nav-link nav-link-page">Sobre nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+</div>
+
         </div>
-    </nav>
+    </div>
+</nav>
+
 
     <main>
         <!-- Hero Section -->
@@ -121,7 +133,7 @@
                             </li>
                         </ul>
                            <a 
-                               href="https://wa.me/5492615919002?text=Estoy%20interesado/a%20en%20el%20plan%20de%202%20dias%20por%20semana" 
+                               href="https://wa.me/5492615919002?text=Hola!%20Estoy%20interesado%20en%20el%20plan%20de%202%20dias%20por%20semana"
                                 class="btn-primary price-btn"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -147,7 +159,7 @@
                  
                         </ul>
                             <a 
-                               href="https://wa.me/5492615919002?text=Estoy%20interesado/a%20en%20el%20plan%20de%203%20dias%20por%20semana" 
+                               href="https://wa.me/5492615919002?text=Hola!%20Estoy%20interesado%20en%20el%20plan%20de%203%20dias%20por%20semana"
                                 class="btn-primary price-btn"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -173,7 +185,7 @@
                            
                         </ul>
                            <a 
-                               href="https://wa.me/5492615919002?text=Estoy%20interesado/a%20en%20el%20plan%20de%205%20dias%20por%20semana" 
+                               href="https://wa.me/5492615919002?text=Hola!%20Estoy%20interesado%20en%20el%20plan%20de%205%20dias%20por%20semana"
                                 class="btn-primary price-btn"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -183,7 +195,7 @@
                     </div>
                      <div class="price-card">
                         <h3 class="price-title">Taekwondo para niños</h3>
-                        <p class="price-amount">Consultar<span class="price-period"></span></p>
+                        <p class="price-amount">$15.000<span class="price-period">/mes</span></p>
                         <ul class="price-features">
                             <li class="price-feature">
                                 <i class="fas fa-check"></i> Años de 6 a 13
@@ -198,7 +210,7 @@
                            
                         </ul>
                            <a 
-                               href="https://wa.me/5492615919002?text=Estoy%20interesado/a%20en%20el%20plan%20de%205%20dias%20por%20semana" 
+                               href="https://wa.me/5492615919002?text=Hola!%20Estoy%20interesado%20en%20inscribir%20a%20mi%20hijo%20en%20taekwondo"
                                 class="btn-primary price-btn"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -206,11 +218,76 @@
                             Elegir Plan
                              </a>   
                     </div>
+                    <div class="price-card">
+                        <h3 class="price-title">Personal trainer</h3>
+                        <p class="price-amount">Consultar<span class="price-period"></span></p>
+                        <ul class="price-features">
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Educación en hábitos saludables: sueño, nutrición y estilo de vida activo.
+                            </li>
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Planes de entrenamiento personalizados según tus objetivos, nivel y tiempo disponible.
+                            </li>
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Seguimiento de progresos con métricas claras y ajustes estratégicos en cada etapa.
+                            </li>
+                           
+                           
+                        </ul>
+                           <a 
+                               href="https://wa.me/5492615919002?text=Hola!%20estoy%20interesado%20en%20el%20servicio%20de%20personal%20trainer"
+                                class="btn-primary price-btn"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                             >
+                            Elegir servicio
+                             </a>   
+                    </div>
 
+                     <div class="price-card">
+                        <h3 class="price-title">Nutricionista</h3>
+                        <p class="price-amount">$15.000<span class="price-period">/consulta</span></p>
+                        <ul class="price-features">
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Planes de alimentación personalizados según tus objetivos y necesidades.
+                            </li>
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Evaluación nutricional mediante fraccionamiento antropometrico y escaneo corporal con balanza de bioimpedancia.
+                            </li>
+                            <li class="price-feature">
+                                <i class="fas fa-check"></i> Identificación de objetivos (bajar grasa, aumentar masa muscular, rendimiento)
+                            </li>
+                           
+                           
+                        </ul>
+                           <a 
+                               href="https://wa.me/5492615919002?text=Hola!%20Estoy%20interesado%20en%20agendar%20una%20consulta" 
+                                class="btn-primary price-btn"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                             >
+                            Elegir servicio
+                             </a>   
+                    </div>
                     
                 </div>
             </div>
         </section>
+         <!-- CTA Sobre Nosotros -->
+            <section class="about-cta-section">
+                <div class="container">
+                 <div class="about-cta-card">
+                     <h3 class="about-cta-title">¿Querés saber más sobre nosotros?</h3>
+                    <p class="about-cta-text">
+                         Conocé nuestra historia, valores y a los profesionales que forman Revolución Box.
+                    </p>
+
+              <a href="sobre-nosotros.html" class="btn-primary about-cta-btn">
+                Conocé Más
+             </a>
+                </div>
+              </div>
+            </section> 
 
         <!-- Galería -->
         <section class="gallery-section">
@@ -321,18 +398,16 @@
                     <h3 class="footer-title">Revolución Box</h3>
                     <p class="footer-description">Transforma tu cuerpo y mente en nuestras instalaciones de primer nivel.</p>
                     <div class="social-links">
-                        <a href="#" class="social-link">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-youtube"></i>
-                        </a>
+                       <a 
+                         href="https://www.instagram.com/revolucion.box" 
+                         class="social-link" 
+                         target="_blank" 
+                             rel="noopener noreferrer"
+                        >   
+    <i class="fab fa-instagram"></i>
+</a>
+
+                        
                     </div>
                 </div>
                 
@@ -343,24 +418,15 @@
                         <li><a href="#servicios" class="footer-link">Servicios</a></li>
                         <li><a href="#precios" class="footer-link">Precios</a></li>
                         <li><a href="#contacto" class="footer-link">Contacto</a></li>
+                        <li><a href="sobre-nosotros.html" class="footer-link">Sobre Nosotros</a></li>
                     </ul>
                 </div>
                 
-                <div class="footer-column">
-                    <h4 class="footer-subtitle">Servicios</h4>
-                    <ul class="footer-links">
-                        <li><a href="#" class="footer-link">Entrenamiento Personal</a></li>
-                        <li><a href="#" class="footer-link">Clases Grupales</a></li>
-                        <li><a href="#" class="footer-link">Evaluación Física</a></li>
-                    </ul>
-                </div>
                 
                
             </div>
             
-            <div class="footer-bottom">
-                <p>&copy; 2024 Revolución Box. Todos los derechos reservados.</p>
-            </div>
+            
         </div>
     </footer>
 
